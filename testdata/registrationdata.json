@@ -1,0 +1,16 @@
+{
+    "url":"https://demoqa.com/automation-practice-form",
+    "firstname" : "Raji",
+    "lastname" : "Antony",
+    "email" : "raji123@gmail.com",
+    "gender":"Female",
+    "Mobile": "9712345670",
+    "dob":"04 April 1983",
+    "Subjects" : "eng",
+    "Hobbies" : ["Reading","Music"],
+    "file":"C:/Users/rajia/OneDrive/Documents/Raji/Playwright_QSpiders/Notes/Assertion.pdf",
+    "address":"Bangalore Karnataka",
+"state" : "Raj",
+"city": "Jai"
+
+}

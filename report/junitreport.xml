@@ -1,0 +1,60 @@
+<testsuites id="" name="" tests="2" failures="1" skipped="0" errors="0" time="14.580643">
+<testsuite name="saucedemoscreenshot.spec.ts" timestamp="2026-12-07T05:39:26.751Z" hostname="chromium" tests="2" failures="1" skipped="0" time="13.194" errors="0">
+<testcase name="demowebshopscreenshot" classname="saucedemoscreenshot.spec.ts" time="6.714">
+</testcase>
+<testcase name="saucedemoscreenshotbyconfig" classname="saucedemoscreenshot.spec.ts" time="6.48">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
+<![CDATA[  [chromium] › saucedemoscreenshot.spec.ts:9:5 › saucedemoscreenshotbyconfig ───────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected: "https://www.saucedemo.com/inventory.html"
+    Received: "https://www.saucedemo.com/"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="en">…</html>
+           - unexpected value "https://www.saucedemo.com/"
+
+
+      12 |     await page.getByPlaceholder("Password").fill("secret");
+      13 |     await page.locator("input#login-button").click();
+    > 14 |     await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html");
+         |                        ^
+      15 | })
+        at C:\Users\rajia\OneDrive\Documents\Raji\Playwright_QSpiders\tests\saucedemoscreenshot.spec.ts:14:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\saucedemoscreenshot-saucedemoscreenshotbyconfig-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

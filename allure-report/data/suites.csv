@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6506","saucedemoscreenshotbyconfig","chromium","2026-12-07","failed","2026-12-07","","saucedemoscreenshot.spec.ts","",""
+"","6517","demowebshopscreenshot","chromium","2026-12-07","passed","2026-12-07","","saucedemoscreenshot.spec.ts","",""
