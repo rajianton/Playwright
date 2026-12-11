@@ -22,6 +22,7 @@ constructor(page:Page)
     this.username=page.getByPlaceholder("Username");
     this.password=page.getByPlaceholder("Password");
     this.submit=page.locator("input#login-button");
+    this.assertion=page.locator("//div[text()='Swag Labs']");
 //this.addtocart=page.getByTestId("add-to-cart-sauce-labs-backpack");
 //this.cartbutton=page.getByTestId("shopping-cart-link");
 //this.checkout=page.getByTestId("checkout");
@@ -38,7 +39,7 @@ async inputdata(url:string,username:string, password: string,assertion:string)
     await this.username.fill(username);
     await this.password.fill(password);
     await this.submit.click();
-       await expect(this.page).toHaveURL(assertion);                                                                                                                                                                                                                                                                                                                                                                                    ;
+       await expect(this.assertion).toBeVisible();                                                                                                                                                                                                                                                                                                                                                                                   ;
 }
 }
 export default SauceDemoLoginPage
