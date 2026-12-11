@@ -33,13 +33,13 @@ constructor(page:Page)
 //this.paymentconfirm=page.locator("//div[text()='Payment Information:']");
 //this.finish=page.getByTestId("finish");
 }
-async inputdata(url:string,username:string, password: string,assertion:string)
+async inputdata(url:string,username:string, password: string)
 {
     await this.page.goto(url);
     await this.username.fill(username);
     await this.password.fill(password);
     await this.submit.click();
-       await expect(this.assertion).toBeVisible();                                                                                                                                                                                                                                                                                                                                                                                   ;
+       await expect(this.page).toHaveURL(/inventory/);                                                                                                                                                                                                                                                                                                                                                                                   ;
 }
 }
 export default SauceDemoLoginPage
